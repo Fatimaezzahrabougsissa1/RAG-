@@ -131,5 +131,5 @@ TP2AGENTAI/
 
 ## 👨‍🎓 Auteur
 
-**Étudiant HESTIM**  
-TP Intelligence Artificielle Distribuée — 2024/2025
+**fatima ezzahra bougsissa**  
+TP Intelligence Artificielle Distribuée — 2025/2026
